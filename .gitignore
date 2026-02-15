@@ -205,3 +205,18 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+
+# YOLO outputs
+vessel_yolo/runs/
+
+# Large datasets
+vessel_yolo/data/images/
+vessel_yolo/data/labels/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+yolov8n.pt
